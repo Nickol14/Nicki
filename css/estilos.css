@@ -1,0 +1,23 @@
+:root{
+    --verde:#00a149;
+    --blanco:#fff;
+    --rojo:#881014;
+    --oscuro:#000;
+    --titulos:'Arima Madurai',curisve;
+    --parrafos:'Mulish',sans-serif;
+
+
+}
+.caja{
+    width: 2000px;
+    height: 2000px;
+    background-color: var(--verde);
+    padding: 20px;
+
+}
+
+.caja p{
+
+     color:var(--blanco);
+     font-size: 30px;
+}
